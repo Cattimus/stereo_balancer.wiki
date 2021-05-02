@@ -36,6 +36,8 @@ Once the loopback audio stream is opened, this thread will run in an infinite lo
 ### Playing audio
 Opening an audio playback stream is very similar to opening an audio recording stream. [This page](https://docs.microsoft.com/en-us/windows/win32/coreaudio/rendering-a-stream) will provide an example of how to do so. There's nothing really special here, it's mostly working in reverse from capturing audio. Rather than reading from the shared buffer, you will be writing to it.
 
+Once the audio playback stream is opened, it will run in an infinite loop that will wait for more data before writing it to the buffer.
+
 ## Mixing streams
 The code for mixing streams is, believe it or not, the most simple part of this entire project. It seems like something that should be a lot more complicated than it is, but apparently not. In order to mix audio streams, the formula is `left channel + right channel / 2`. "But wait, it can't possibly be that simple" I hear you protest. As evidence, I'll provide the function that mixes the actual audio streams here:
 
