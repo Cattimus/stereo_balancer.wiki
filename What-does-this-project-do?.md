@@ -8,4 +8,4 @@ The problem is not generally this intentional mixing of stereo sound, but rather
 
 ### The solution
 
-The most simple solution (and the one that was chosen for this project) is to simply mix the stereo channels together into one mono channel, and then copy this channel to both streams. This allows the audio to remain a stereo signal and removes the unbalanced nature without removing any actual data. however, this will destroy the unbalanced stereo effect that is sometimes desired by content providers. Details on the implementation of this will be provided below along with a description of all the components.
+The most simple solution (and the one that was chosen for this project) is to simply mix the stereo channels together into one mono channel, and then copy this channel to both streams. This allows the audio to remain a stereo signal and removes the unbalanced nature without removing any actual data. however, this will destroy the unbalanced stereo effect that is sometimes desired by content providers. Details on the implementation of this are provided here(link).
